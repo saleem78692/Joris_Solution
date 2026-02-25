@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-brown: #A66A4A;
+    --primary-blue: #243E5C;
+    --white: #ffffff;
+    --light-gray: #f7f7f7;
+    --dark-gray: #999;
+    --text-dark: #333333;
+}
+
+/* first navbar  */
+.first-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    background-color: var(--primary-brown);
+}
+
+.secound-nav {
+    background-color: var(--primary-blue) !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-item a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 18px;
+    position: relative;
+}
+
+.nav-item a::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--white);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.nav-item a:hover::before {
+    width: 100%;
+}
+
+.nav-item a:hover {
+    color: var(--primary-brown);
+}
+
+.dropdown-menu {
+    background-color: var(--primary-blue);
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: var(--primary-brown);
+}
+
+.dropdown-item a {
+    color: var(--text-dark) !important;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 16px;
+}
+
+.btn:hover {
+    color: var(--white) !important;
+}
+
+#welcome {
+    height: auto;
+    background-color: var(--primary-blue);
+}
+
+.wel-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.wel {
+    color: var(--primary-brown);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.para {
+    color: var(--white);
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.mark {
+    color: var(--primary-brown);
+    width: 70px;
+    ;
+}
+
+.card {
+    background-color: var(--light-gray);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    height: 350px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-body img {
+    width: 100%;
+    height: 100%;
+}
+
+.card-footer {
+    background-color: var(--primary-brown);
+    border: none;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--light-gray);
+    margin-bottom: 10px;
+
+}
+
+#experience {
+    background-color: var(--text-dark);
+}
+
+.exp-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.exp {
+    color: var(--primary-brown);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.let {
+    color: var(--white);
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.exp-btn {
+    display: flex;
+    gap: 20px;
+    padding: 0px 0px 0px 50px;
+}
+
+.exp-btn button {
+    color: var(--primary-brown);
+    border: 1px solid var(--primary-brown);
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: var(--text-dark);
+}
+
+.exp-btn button:hover {
+    background-color: var(--primary-brown);
+    color: var(--white) !important;
+}
+
+.active {
+    background-color: var(--primary-brown) !important;
+    color: var(--white) !important;
+}
+
+.exp-para p {
+    color: var(--white);
+    font-size: 18px;
+    line-height: 1.5;
+    padding: 10px 10px 10px 50px;
+}
+
+
+#practice {
+    background-color: var(--light-gray);
+}
+
+#practice .head {
+    color: var(--text-dark);
+    padding: 50px;
+    text-decoration: underline var(--primary-brown);
+    text-decoration-thickness: 5px;
+    text-underline-offset: 10px;
+
+}
+
+.practice-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.practice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0px 50px;
+}
+
+.practice-list div {
+    color: var(--text-dark);
+    font-size: 18px;
+    line-height: 1.5;
+    background-color: var(--white);
+    padding: 10px;
+    border-left: 5px solid var(--primary-brown);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.practice-list div:hover {
+    background-color: var(--primary-blue);
+    color: var(--white) !important;
+    transform: translateY(-8px);
+    transition: transform 0.7s ease;
+}
+
+.card .card-body img {
+    object-fit: cover;
+}
+
+.card .card-body img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.card .card-body {
+    overflow: hidden;
+}
+
+#testomonial {
+    background-color: var(--primary-blue);
+    opacity: 0.9;
+}
+
+.swiper {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+}
+
+#last {
+    height: auto;
+    width: 100%;
+}
+
+.card-img-top:hover {
+    transform: scale(1.1);
+    transition: 0.7s ease;
+    overflow: hidden;
+}
+
+.card {
+    overflow: hidden;
+}
+
+#footer {
+    background-color: var(--primary-blue);
+    height: auto;
+}
+#footer img{
+    height: 60px;
+}
+.icon{
+    display: flex;
+    justify-content: space-between;
+    width: 150px;
+    margin-top: 15px;
+}
+.icon a i{
+    font-size: 30px;
+    color: yellow;
+}
+.icon a i:hover{
+    color: var(--light-gray);
+}
